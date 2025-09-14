@@ -1,0 +1,23 @@
+AKUN
+
+////////////////////////////
+
+Petugas
+
+Email: petugas@example.com
+Password: petugas123
+
+////////////////////////////
+
+Anggota
+
+Email: anggota@example.com
+Password: anggota123
+
+Email: anggota2@example.com
+Password: anggota123
+
+Email: anggota3@example.com
+Password: anggota123
+
+////////////////////////////
